@@ -1,0 +1,72 @@
+<nav
+  class="fixed top-0 left-0 w-full z-50 transition-all duration-300"
+  [ngClass]="scrolled ? 'bg-black/80 backdrop-blur-md shadow-lg' : 'bg-transparent'"
+>
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+    <!-- Logo -->
+    <a routerLink="/" class="flex items-center gap-2 group">
+      <img 
+        src="assets/logo.png" 
+        alt="Nova Agency Logo"
+        class="h-12 md:h-16 w-auto transition-transform duration-300 group-hover:scale-105"
+      >
+      <span class="hidden sm:block text-xl md:text-2xl font-bold tracking-wide">
+        <span class="text-white">Nova</span>
+        <span class="text-violet-500">Agency</span>
+      </span>
+    </a>
+
+    <!-- Desktop Menu -->
+   <ul class="hidden md:flex items-center gap-8 text-gray-300 font-medium">
+  <li><a href="#inicio" class="hover:text-violet-400 transition">Inicio</a></li>
+  <li><a href="#servicios" class="hover:text-violet-400 transition">Servicios</a></li>
+  <li><a href="#proyectos" class="hover:text-violet-400 transition">Proyectos</a></li>
+  <li><a href="#packs" class="hover:text-violet-400 transition">Packs</a></li>
+  <li><a href="#contacto" class="hover:text-violet-400 transition">Contacto</a></li>
+</ul>
+
+    <!-- Desktop CTA -->
+    <a 
+      href="https://wa.me/5492615611131?text=Hola%20quiero%20impulsar%20mi%20negocio%20con%20Nova"
+      target="_blank"
+      class="hidden md:block bg-violet-600 hover:bg-violet-700 text-white px-6 py-2 rounded-full font-semibold transition shadow-lg shadow-violet-600/20"
+    >
+      Impulsar mi negocio
+    </a>
+
+    <!-- Mobile Button -->
+    <button
+      class="md:hidden text-white text-2xl"
+      (click)="toggleMenu()"
+    >
+      ☰
+    </button>
+
+  </div>
+
+  <!-- Mobile Menu -->
+  <div 
+    *ngIf="menuOpen" 
+    class="md:hidden bg-[#0A0A0F] backdrop-blur-md border-t border-white/10 px-6 pb-8 pt-6 space-y-6"
+  >
+
+   <ul class="flex flex-col gap-5 text-gray-300 font-medium text-lg">
+  <li><a href="#inicio" (click)="toggleMenu()" class="hover:text-violet-400 transition">Inicio</a></li>
+  <li><a href="#servicios" (click)="toggleMenu()" class="hover:text-violet-400 transition">Servicios</a></li>
+  <li><a href="#proyectos" (click)="toggleMenu()" class="hover:text-violet-400 transition">Proyectos</a></li>
+  <li><a href="#packs" (click)="toggleMenu()" class="hover:text-violet-400 transition">Packs</a></li>
+  <li><a href="#contacto" (click)="toggleMenu()" class="hover:text-violet-400 transition">Contacto</a></li>
+</ul>
+
+    <!-- Mobile CTA -->
+    <a 
+      href="https://wa.me/5492615611131?text=Hola%20quiero%20impulsar%20mi%20negocio%20con%20Nova"
+      target="_blank"
+      class="block w-full text-center bg-violet-600 hover:bg-violet-700 text-white px-6 py-3 rounded-full font-semibold transition shadow-lg shadow-violet-600/30"
+    >
+      Impulsar mi negocio
+    </a>
+
+  </div>
+</nav>

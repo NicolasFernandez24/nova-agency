@@ -1,0 +1,113 @@
+<section class="py-20 md:py-32 bg-[#0F0F16] text-white">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Header -->
+    <div class="text-center mb-14 md:mb-20">
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight">
+        Planes diseñados para impulsar tu negocio
+      </h2>
+      <p class="mt-4 md:mt-6 text-base md:text-lg text-gray-400 max-w-2xl mx-auto">
+        Elegí el nivel que mejor se adapte a tu etapa actual.
+        Nosotros nos encargamos del resto.
+      </p>
+    </div>
+
+    <!-- Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10">
+
+      <!-- PACK 1 -->
+      <div class="bg-[#151521] border border-white/5 rounded-3xl p-7 md:p-10 hover:border-violet-500/40 transition">
+
+        <h3 class="text-xl md:text-2xl font-bold">Pack Impulso</h3>
+        <p class="mt-2 text-sm md:text-base text-gray-400">
+          Ideal para negocios que están comenzando
+        </p>
+
+        <div class="mt-6 text-3xl md:text-4xl font-extrabold">
+          $450.000 ARS
+        </div>
+
+        <ul class="mt-6 md:mt-8 space-y-3 md:space-y-4 text-sm md:text-base text-gray-300">
+          <li>✔ Diseño de logo</li>
+          <li>✔ Identidad visual básica</li>
+          <li>✔ 6 piezas para redes sociales</li>
+          <li>✔ Landing page profesional</li>
+        </ul>
+
+        <button
+          (click)="contactPlan('Pack Impulso')"
+          class="mt-8 md:mt-10 w-full bg-violet-600 hover:bg-violet-700 px-6 py-3 rounded-full font-semibold transition">
+          Quiero este plan
+        </button>
+
+      </div>
+
+
+      <!-- PACK 2 DESTACADO -->
+      <div class="relative bg-gradient-to-b from-violet-600/20 to-transparent border border-violet-500/40 rounded-3xl p-7 md:p-10 md:scale-105">
+
+        <!-- Badge -->
+        <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-violet-600 px-4 py-1 rounded-full text-xs md:text-sm font-semibold">
+          Más elegido
+        </div>
+
+        <h3 class="text-xl md:text-2xl font-bold">Pack Crecimiento</h3>
+        <p class="mt-2 text-sm md:text-base text-gray-300">
+          Para negocios que quieren profesionalizar su imagen
+        </p>
+
+        <div class="mt-6 text-3xl md:text-4xl font-extrabold">
+          $620.000 ARS
+        </div>
+
+        <ul class="mt-6 md:mt-8 space-y-3 md:space-y-4 text-sm md:text-base text-gray-200">
+          <li>✔ Diseño de logo + manual básico</li>
+          <li>✔ 12 piezas para redes sociales</li>
+          <li>✔ Sitio web completo</li>
+          <li>✔ Optimización básica SEO</li>
+          <li>✔ Integración WhatsApp</li>
+        </ul>
+
+        <button
+          (click)="contactPlan('Pack Crecimiento')"
+          class="mt-8 md:mt-10 w-full bg-violet-600 hover:bg-violet-700 px-6 py-3 rounded-full font-semibold transition shadow-lg shadow-violet-600/30">
+          Impulsar mi negocio
+        </button>
+
+      </div>
+
+
+      <!-- PACK 3 -->
+      <div class="bg-[#151521] border border-white/5 rounded-3xl p-7 md:p-10 hover:border-violet-500/40 transition">
+
+        <h3 class="text-xl md:text-2xl font-bold">Pack Expansión</h3>
+        <p class="mt-2 text-sm md:text-base text-gray-400">
+          Para marcas que buscan escalar
+        </p>
+
+        <div class="mt-6 text-3xl md:text-4xl font-extrabold">
+          $750.000 ARS
+        </div>
+
+        <ul class="mt-6 md:mt-8 space-y-3 md:space-y-4 text-sm md:text-base text-gray-300">
+          <li>✔ Branding completo</li>
+          <li>✔ Gestión estratégica de redes</li>
+          <li>✔ E-commerce o sistema personalizado</li>
+          <li>✔ Automatización básica</li>
+          <li>✔ Calendario 30 diseños</li>
+        </ul>
+
+        <button
+          (click)="contactPlan('Pack Expansión')"
+          class="mt-8 md:mt-10 w-full bg-violet-600 hover:bg-violet-700 px-6 py-3 rounded-full font-semibold transition">
+          Quiero este plan
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>

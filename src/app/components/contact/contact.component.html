@@ -1,0 +1,90 @@
+<section class="py-20 md:py-32 bg-[#0A0A0F] text-white">
+
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Header -->
+    <div class="text-center mb-14 md:mb-20">
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight">
+        Hablemos sobre tu proyecto
+      </h2>
+      <p class="mt-4 md:mt-6 text-gray-400 max-w-2xl mx-auto">
+        Contanos en qué etapa está tu negocio y te ayudamos a llevarlo al siguiente nivel.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-12 md:gap-16 items-start">
+
+      <!-- Información -->
+      <div>
+        <h3 class="text-xl md:text-2xl font-bold mb-6">
+          Información de contacto
+        </h3>
+
+        <div class="space-y-5 text-gray-300 text-sm md:text-base">
+          <p>📍 Mendoza, Argentina</p>
+          <p>
+            📧 
+            <a href="mailto:contactonovagencia@gmail.com" 
+            class="hover:text-violet-400 transition">
+            contactonovagencia&#64;gmail.com
+        </a>
+        </p>
+        <p>
+             📱 
+            <a href="tel:+5492615611131"
+            class="hover:text-violet-400 transition">
+             +54 9 261 5611131
+            </a>
+        </p>
+        </div>
+
+        <a 
+          href="https://wa.me/5492615611131?text=Hola%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios"
+          target="_blank"
+          class="inline-block mt-8 bg-violet-600 hover:bg-violet-700 px-8 py-3 rounded-full font-semibold transition shadow-lg shadow-violet-600/20">
+          Escribir por WhatsApp
+        </a>
+      </div>
+
+      <form (ngSubmit)="sendToWhatsapp()" #contactForm="ngForm" class="space-y-6">
+
+        <input 
+            type="text"
+            name="nombre"
+            [(ngModel)]="nombre"
+            required
+            placeholder="Nombre"
+            class="w-full bg-[#151521] border border-white/10 rounded-xl px-4 py-3"
+        >
+
+        <input 
+            type="email"
+            name="email"
+            [(ngModel)]="email"
+            required
+            placeholder="Email"
+            class="w-full bg-[#151521] border border-white/10 rounded-xl px-4 py-3"
+        >
+
+        <textarea 
+            rows="4"
+            name="mensaje"
+            [(ngModel)]="mensaje"
+            required
+            placeholder="Contanos sobre tu proyecto..."
+            class="w-full bg-[#151521] border border-white/10 rounded-xl px-4 py-3"
+        ></textarea>
+
+        <button
+            type="submit"
+            class="w-full bg-violet-600 hover:bg-violet-700 px-6 py-3 rounded-full font-semibold transition">
+            Enviar mensaje
+        </button>
+
+        </form>
+
+    </div>
+
+  </div>
+
+</section>
